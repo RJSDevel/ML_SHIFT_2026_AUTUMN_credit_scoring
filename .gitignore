@@ -10,6 +10,7 @@ __pycache__/
 catboost_info/
 notebooks/submission.zip
 datasets/original/*.csv
+datasets/original/*.ipynb
 datasets/prepared/*.parquet
 .DS_Store
 Thumbs.db
