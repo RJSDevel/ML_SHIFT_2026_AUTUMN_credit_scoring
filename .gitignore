@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+*.cbm
+*.pkl
+catboost_info/
+notebooks/submission.zip
+datasets/original/*.csv
+datasets/prepared/*.parquet
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
